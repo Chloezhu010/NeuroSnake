@@ -1,0 +1,7 @@
+{
+  "name": "NeuroSnake: Gesture Command",
+  "description": "A cyberpunk-themed Snake game controlled by real-time hand gestures using MediaPipe and React.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
